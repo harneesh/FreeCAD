@@ -529,12 +529,12 @@ void DlgSettingsGeneral::translateIconSizes()
     };
 
     QStringList sizes;
-    sizes << tr("Small (%1px)").arg(getSize(0));
-    sizes << tr("Medium (%1px)").arg(getSize(1));
-    sizes << tr("Large (%1px)").arg(getSize(2));
-    sizes << tr("Extra large (%1px)").arg(getSize(3));
+    sizes << tr("Small (%1 px)").arg(getSize(0));
+    sizes << tr("Medium (%1 px)").arg(getSize(1));
+    sizes << tr("Large (%1 px)").arg(getSize(2));
+    sizes << tr("Extra large (%1 px)").arg(getSize(3));
     if (ui->toolbarIconSize->count() > 4) {
-        sizes << tr("Custom (%1px)").arg(getSize(4));
+        sizes << tr("Custom (%1 px)").arg(getSize(4));
     }
 
     for (int index = 0; index < sizes.size(); index++) {
